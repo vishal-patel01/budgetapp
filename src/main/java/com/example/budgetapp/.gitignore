@@ -1,0 +1,30 @@
+# Compiled class files
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+.m2/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H2 Database (in-memory, but ignore any files)
+*.mv.db
